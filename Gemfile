@@ -45,6 +45,8 @@ group :development do
   # gem "spring"
 end
 
+gem 'dotenv-rails', groups: [:development, :test]
+
 gem "bcrypt", "~> 3.1"
 gem "jwt", "~> 3.1"
 gem 'jsonapi-serializer', '~> 2.2'

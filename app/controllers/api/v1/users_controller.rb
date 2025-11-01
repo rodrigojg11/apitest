@@ -1,7 +1,7 @@
 class Api::V1::UsersController < ApplicationController
   def index
     @users = User.all
-    render json: serialized(@user, UserSerializer), status: 200
+    render json: serialized(@users, UserSerializer), status: 200
   end
 
   def create
@@ -21,6 +21,6 @@ class Api::V1::UsersController < ApplicationController
   private
 
   def user_params
-    params.require(user).permit(:email, :password)
+    params.require(:user).permit(:email, :password)
   end
 end
